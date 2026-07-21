@@ -1,3 +1,5 @@
+// Change menu.jsx to Menu.jsx 
+
 import restaurantData from "../../data/restaurantData";
 
 import Container from "../ui/Container";
@@ -10,7 +12,7 @@ function Menu() {
   return (
 
     <section
-      className="bg-white py-24"
+      className="bg-white py-24"  
     >
 
       <Container>

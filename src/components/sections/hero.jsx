@@ -1,3 +1,5 @@
+// Change hero.jsx to Hero.jsx
+
 import {
   FaCalendarAlt,
   FaUtensils,
